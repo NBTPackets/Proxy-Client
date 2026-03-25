@@ -3,23 +3,18 @@
   "id": "proxyclient",
   "version": "${version}",
 
-  "name": "Proxy Server",
-  "description": "Allows you to connect to servers through a proxy",
+  "name": "Proxy Client",
   "authors": [
-    "Fiw"
+    "NBTPackets"
   ],
   "contact": {
-    "homepage": "https://www.curseforge.com/minecraft/mc-mods/proxy-server",
-    "sources": "https://github.com/ArtFect/Proxy-Server"
+    "sources": "https://github.com/NBTPackets/Proxy-Client"
   },
-
-  "license": "MIT",
-  "icon": "assets/proxyclient/icon.png",
 
   "environment": "*",
   "entrypoints": {
     "main": [
-      "ru.fiw.proxyclient.ProxyClient"
+      "github.com.nbtpackets.ProxyClient"
     ]
   },
   "mixins": [
